@@ -103,7 +103,7 @@
 "meetings": "Meetings",
 "score": {"t": "Punktzahl", "note": "Generic score (resume score, AI score)."},
 "transcriptions": {"t": "Transkriptionen", "note": "'Get perfect transcriptions of your meetings'."},
-"notes": "Anmerkungen",
+"notes": "Protokoll",
 "text": "Text",
 "file": "Datei",
 "AI-generated": "KI-generiert",
